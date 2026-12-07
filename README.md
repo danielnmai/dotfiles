@@ -101,6 +101,14 @@ chsh -s $(which zsh)
 
 **macOS (Homebrew):**
 
+Install everything in `~/.Brewfile` (core tools, starship, fzf, LazyVim deps, apps):
+
+```bash
+brew bundle --global
+```
+
+Or install the core tools individually:
+
 ```bash
 brew install zsh tmux neovim curl
 ```
@@ -113,12 +121,21 @@ brew install zsh tmux neovim curl
 git clone https://github.com/zsh-users/zsh-autosuggestions ${ZSH_CUSTOM:-~/.oh-my-zsh/custom}/plugins/zsh-autosuggestions
 git clone https://github.com/zsh-users/zsh-syntax-highlighting ${ZSH_CUSTOM:-~/.oh-my-zsh/custom}/plugins/zsh-syntax-highlighting
 git clone https://github.com/jeffreytse/zsh-vi-mode ${ZSH_CUSTOM:-~/.oh-my-zsh/custom}/plugins/zsh-vi-mode
+git clone https://github.com/grigorii-zander/zsh-npm-scripts-autocomplete ${ZSH_CUSTOM:-~/.oh-my-zsh/custom}/plugins/zsh-npm-scripts-autocomplete
 ```
 
 #### Starship prompt
 
+**Debian/Ubuntu:**
+
 ```bash
 curl -sS https://starship.rs/install.sh | sh
+```
+
+**macOS:**
+
+```bash
+brew install starship
 ```
 
 #### fzf
