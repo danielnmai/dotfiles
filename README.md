@@ -87,6 +87,15 @@ config checkout
 config config --local status.showUntrackedFiles no
 ```
 
+Ignore every untracked file, so "stage all" (`config add -A`, lazygit's `a`)
+only stages tracked files instead of scanning the whole home folder:
+
+```bash
+echo '*' >> ~/.cfg/info/exclude
+```
+
+New files then need `-f` to add: `config add -f ~/.config/foo/bar`.
+
 ### 9. Install dependencies
 
 #### Core tools

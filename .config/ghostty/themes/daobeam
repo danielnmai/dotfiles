@@ -1,0 +1,23 @@
+# DaoBeam (light) — colors from the VS Code "Daobeam" theme by mike-flanigan
+background = #E0DBC7
+foreground = #171717
+cursor-color = #171717
+cursor-text = #E0DBC7
+selection-background = #ADD6FF
+selection-foreground = #171717
+palette = 0=#171717
+palette = 1=#880000
+palette = 2=#005800
+palette = 3=#872D05
+palette = 4=#000088
+palette = 5=#880088
+palette = 6=#008888
+palette = 7=#D1CAAB
+palette = 8=#666666
+palette = 9=#CC0000
+palette = 10=#009100
+palette = 11=#B95C00
+palette = 12=#0074C1
+palette = 13=#B000B0
+palette = 14=#00AAAA
+palette = 15=#EDEBDE

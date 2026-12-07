@@ -73,8 +73,15 @@ export ZSH="$HOME/.oh-my-zsh"
 
 # IMPORTANT: Define zvm hooks BEFORE loading plugins
 zvm_before_init() {
-  ZVM_INSERT_MODE_CURSOR=$'\e[5 q\e]12;#00FFFF\a'
-  ZVM_NORMAL_MODE_CURSOR=$'\e[1 q\e]12;#00FFFF\a'
+  ZVM_INSERT_MODE_CURSOR=$'\e[5 q\e]112\a'
+  ZVM_NORMAL_MODE_CURSOR=$'\e[1 q\e]112\a'
+}
+
+# Option+Left/Right/Backspace work on words without leaving insert mode
+zvm_after_init() {
+  bindkey -M viins '^[b' backward-word '^[[1;3D' backward-word
+  bindkey -M viins '^[f' forward-word  '^[[1;3C' forward-word
+  bindkey -M viins '^[^?' backward-kill-word
 }
 
 ZSH_TMUX_AUTOSTART=true

@@ -1,4 +1,5 @@
-theme = kanagawa wave
+# theme = kanagawa wave
+theme = light:daobeam,dark:kanagawa wave
 macos-option-as-alt = true
 clipboard-read = allow
 font-size = 12
