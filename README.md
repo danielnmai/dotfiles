@@ -18,8 +18,7 @@ https://www.atlassian.com/git/tutorials/dotfiles
 
 ### 1. Download essential apps (macOS)
 
-- [Ungoogled Chromium](https://ungoogled-software.github.io/ungoogled-chromium-binaries/)
-  - Install the [Chromium Web Store](https://github.com/nicedoc/nicedoc.io) extension to enable installing extensions from the Chrome Web Store
+- [Brave](https://brave.com/download/)
   - [Bitwarden](https://chromewebstore.google.com/detail/bitwarden-password-manage/nngceckbapebfimnlniiiahkandclblb) — password manager
   - [Vimium](https://chromewebstore.google.com/detail/vimium/dbepggeogbaibhgnhhndojpepiihcmeb) — vim-like navigation
 - [Ghostty](https://ghostty.org/)
